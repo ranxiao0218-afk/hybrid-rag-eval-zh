@@ -1,0 +1,24 @@
+q01	标识符	repeat_interleave 的开销算进 cache_bytes 了吗	kv_group:2 kv_size:1
+q02	标识符	key_padding_mask 和 attn_mask 的 True 是一个意思吗	mask_bool:2
+q03	标识符	如何定位 future_source	cite_future:2
+q04	标识符	为什么 no_effect 可以重试而 unknown 不行	trace_duplicate:2
+q05	标识符	finish 之后调用工具怎么标记	trace_limit:2
+q06	标识符	reconcile 会不会再次创建工单	agent_reconcile:2
+q07	标识符	做 SFT 时 ignore_index 要遮到哪个 token	lora_loss:2
+q08	标识符	出现 quote_mismatch 后如何查多条引用	cite_mismatch:2
+q09	口语	两条训练样本接起来会不会偷看到前一条的答案	mask_pack:2
+q10	口语	电脑死机前可能已经开过单了，怎么查证又不再开一遍	agent_reconcile:2 agent_dedupe:1
+q11	口语	换了新口令以后怎么知道旧本事还在不在	lora_eval:2
+q12	口语	引用里一个字都没改，意思怎么完全相反了	cite_context:2
+q13	口语	两个人接手同一个活，先来的那位晚点回来会覆盖结果吗	agent_lease:2
+q14	口语	先执行后让主管签字算不算经过许可	trace_approval:2
+q15	口语	我把长度归零，之前用户留下的数据还在内存里吗	kv_reset:2
+q16	口语	为什么得了满分还是被要求再查一次	research_stall:2 research_stop:1
+q17	多证据	小模型有一个字猜错了，后面的字还能用吗，新字怎么选	spec_suffix:2 spec_reject:2
+q18	多证据	多头改成分组查询以后怎么估算长上下文的显存	kv_size:2 kv_group:2
+q19	多证据	一个引用怎么同时核实摘录和首次出现的时间	cite_mismatch:2 cite_future:2
+q20	多证据	适配器刚装上和折叠进主干后分别如何验证预测没有改变	lora_init:2 lora_merge:2
+q21	多证据	超过尝试次数后还能找回已经提交的订单号吗	agent_budget:2 agent_reconcile:2
+q22	多证据	随机生成和取最大值的推理该怎么验证草稿接受算法没有偏差	spec_dist:2 spec_accept:1
+q23	多证据	批量并行执行时既要识别丢失的返回又要发现重复的业务动作	trace_pair:2 trace_duplicate:2 agent_dedupe:1
+q24	多证据	缓存续写两个位置时怎么防止看见未来，以及某层中断怎么回退	kv_mask:2 kv_cursor:2
